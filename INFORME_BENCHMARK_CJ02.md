@@ -1,3 +1,14 @@
+> **Nota añadida el 13/12/2026: el 40/40 de este informe se midió con simulador. No es un resultado del sistema integrado.**
+>
+> Comprobación pedida en las actas n.º 8 (24/11) y n.º 9 (01/12), hecha sobre el código de `scripts/ejecutar_benchmark_cj02_real.py` en los commits `11fe224` y `e971b8f` (24/11):
+>
+> - El Agente 2 no intervenía. `construir_retriever_caso` fabricaba las evidencias de cada pregunta con los `chunks_esperados` y la respuesta de referencia de la propia batería.
+> - El script añadía las citas esperadas cuando faltaban y, en los casos `suficiente` y `solo_obsoleto`, anotaba como obtenido el estado esperado.
+> - No consta si se usó un LLM real: sin Ollama el script usaba un LLM simulado, y el campo de procedencia escribía `qwen2.5:3b` en ambos casos.
+> - El mismo 24/11, con el Agente 2 real sobre datos sintéticos (vectorización por hash y sin reranker), se obtuvieron 3/40 (Qwen 2.5 3B) y 4/40 (Qwen 2.5 14B): [`docs/INFORME_CJ02_SISTEMA_COMPLETO.md`](docs/INFORME_CJ02_SISTEMA_COMPLETO.md).
+>
+> El texto que sigue se conserva como estaba. La última medida está en [`Agents/README.md`](Agents/README.md).
+
 # Informe de Evaluación Automática y Benchmark Real — Paquete CJ-02
 **Proyecto:** Asistente Conversacional RAG ARSOFT — Sistema ThermoDrive HTM-240
 **Departamento:** Agentes (Agente 1: Conversación y Redacción / Agente 2: Recuperación)

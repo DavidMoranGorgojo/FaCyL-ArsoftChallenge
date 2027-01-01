@@ -128,7 +128,7 @@ python Test/test_Models/evaluar_benchmark.py \
   --salida Test/test_Models/metricas_cj02_real_resultado.json
 ```
 
-**Última medida (11-12-2026, con el clúster Legio y el Agente 2 real):** 36 de 36 preguntas puntuadas correctas sobre las 40, sin respuestas incorrectas ni incompletas; tiempo mediano 5,1 s y máximo 11,0 s. En tres tandas de preguntas a mano contrastadas con el corpus, 17 de 18 bien (falla «aceite del motor» dentro de un chat, que sale «sin evidencia» en vez de «fuera de ámbito»). Se midió con un corrector propio que no está en el repositorio, y las 40 preguntas se usaron para ajustar el agente: no garantiza que no haya alucinaciones.
+**Última medida (11-12-2026, con el clúster Legio y el Agente 2 real):** 36 de 36 preguntas puntuadas correctas sobre las 40, sin respuestas incorrectas ni incompletas; tiempo mediano 5,1 s y máximo 11,0 s. En tres tandas de preguntas a mano contrastadas con el corpus, 17 de 18 bien (falla «aceite del motor» dentro de un chat, que sale «sin evidencia» en vez de «fuera de ámbito»). Se midió con un corrector propio, [`Test/test_Models/medir_cj02.py`](../Test/test_Models/medir_cj02.py), y las 40 preguntas se usaron para ajustar el agente: no garantiza que no haya alucinaciones.
 
 El informe técnico [INFORME_BENCHMARK_CJ02.md](../INFORME_BENCHMARK_CJ02.md) es anterior a esta medida.
 
