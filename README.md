@@ -65,8 +65,8 @@ sequenceDiagram
 Hace falta Ubuntu o WSL2 con sesión gráfica y Apptainer instalado ([guía para Windows](apptainer/GUIA_INSTALACION_WINDOWS.md)). En la terminal de Ubuntu:
 
 ```bash
-git clone https://github.com/DavidMoranGorgojo/Direccion_de_Proyectos.git
-cd Direccion_de_Proyectos
+git clone https://github.com/DavidMoranGorgojo/FaCyL-ArsoftChallenge.git
+cd FaCyL-ArsoftChallenge
 bash apptainer/start-all.sh
 ```
 
